@@ -26,8 +26,8 @@ A structured, hands-on path from Python and mathematics to Machine Learning, Dee
 ## Quick start
 
 ```bash
-git clone https://github.com/<owner>/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/IeteCouncil/AIML-Training-Program.git
+cd AIML-Training-Program
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install numpy pandas matplotlib scikit-learn jupyter
