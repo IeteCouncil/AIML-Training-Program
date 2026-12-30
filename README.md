@@ -54,4 +54,4 @@ Submit through a pull request. Follow the [submission guide](07_Training-Program
 
 ## Maintainers
 
-IETE Student Council. Questions: open a GitHub issue or write to `<contact email>`.
+IETE Student Council. Questions: open a GitHub issue or write to `iete.engg@somaiya.edu`.
